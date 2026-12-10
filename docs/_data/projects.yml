@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Tabularis
+  title: Tabularis
+  category: developer-tools
+  tagline: Open-source desktop SQL workspace for 15+ databases, with a built-in MCP server for AI agents.
+  description: Tabularis is an open-source desktop SQL workspace for PostgreSQL, MySQL/MariaDB, SQLite and 12+ more databases like DuckDB, ClickHouse, Redis and Firestore. Its built-in MCP server lets Claude, Cursor and Devin (formerly Windsurf) read your schema and run queries in the same app you already use.
+  homepage: tabularis.dev
+  repository: github.com/TabularisDB/tabularis
+  license: Apache-2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
