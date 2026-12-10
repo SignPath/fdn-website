@@ -589,6 +589,15 @@
   repository: github.com/Gdalik/EarQuiz_Frequencies
   license: GPL-3.0-only
 
+- id: EasyTier
+  title: EasyTier
+  category: other
+  tagline: A simple, decentralized mesh VPN with WireGuard support.
+  description: EasyTier is a simple, secure, decentralized tool for intranet penetration and remote networking, suitable for various scenarios such as remote work, remote access, and game acceleration. It requires no public IP and no complex configuration, enabling secure interconnection between devices in different locations with ease.
+  homepage: easytier.cn/en/
+  repository: github.com/EasyTier/EasyTier
+  license: LGPL-3.0-only
+
 - id: Endless-Host-Roles
   title: Endless Host Roles
   category: gaming
