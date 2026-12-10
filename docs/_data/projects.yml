@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: OpenIGI
+  title: OpenIGI
+  category: gaming
+  tagline: An open-source reimplementation of the Project I.G.I. and I.G.I. 2 game engine, played with your own copy of the original games.
+  description: "OpenIGI is a GPL-3.0 clean-room reimplementation of the engine behind Project I.G.I. (2000) and I.G.I. 2: Covert Strike (2003). It plays the original missions faithfully from the player's own copy of the games (it ships none of their data) and adds a modern renderer, co-op and multiplayer, mod support, a mission editor and a launcher that installs and updates the game. It runs on Windows, Linux, macOS and in the browser."
+  homepage: openigi.com
+  repository: github.com/OpenIGI/OpenIGI
+  license: GPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
