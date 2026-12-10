@@ -1187,6 +1187,15 @@
   repository: github.com/kovamd/kova
   license: GPL-3.0-or-later
   
+- id: Kover
+  title: Kover
+  category: productivity
+  tagline: An unofficial cross-platform Kavita client
+  description: A dedicated cross-platform Kavita client featuring offline reading with seamless progress synchronization. Works on mobile, desktop, and web
+  homepage: github.com/rodonisi/kover
+  repository: github.com/rodonisi/kover
+  license: Apache-2.0
+
 - id: KSP-CKAN
   title: KSP-CKAN
   category: gaming
