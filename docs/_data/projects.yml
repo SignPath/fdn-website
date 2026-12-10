@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: second-brain-cloudflare
+  title: second-brain-cloudflare
+  category: ai-tools
+  tagline: One shared, self-hosted memory for Claude, ChatGPT, Cursor, and every other AI tool you use.
+  description: "Second Brain gives AI tools a persistent, shared memory that belongs to the user. It runs as a Cloudflare Worker inside the user's own Cloudflare account — self-hosted and MIT-licensed, so memories are never held by a third party. Connected tools (Claude, ChatGPT, Cursor, and any MCP-compatible client) store and semantically recall context as the user works: decisions, preferences, and project knowledge that would otherwise be re-explained every session. The binaries to be signed belong to the Second Brain desktop app for Windows and macOS, which provisions a Second Brain into the user's own account with no command-line steps and then acts as the native shell for their personal dashboard."
+  homepage: github.com/rahilp/second-brain-cloudflare
+  repository: github.com/rahilp/second-brain-cloudflare
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
