@@ -2808,6 +2808,16 @@
   repository: github.com/brondavies/TrayToolbar
   license: MIT
   
+- id: TrenchBroom
+  title: TrenchBroom
+  category: gaming
+  tagline: A modern cross-platform level editor for Quake-engine based games.
+  description: TrenchBroom is a level editing program for brush-based game engines such as Quake, Quake 2, and Hexen 2. TrenchBroom is easy to use and provides many simple and advanced tools to create complex and interesting levels with ease.
+  homepage: trenchbroom.github.io/
+  repository: github.com/TrenchBroom/TrenchBroom
+  license: GPL-3.0-only
+  wikipedia: en.wikipedia.org/wiki/Quake_modding#Other_tools
+
 - id: TurboVNC
   title: TurboVNC
   category: developer-tools
