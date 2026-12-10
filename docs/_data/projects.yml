@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: LUKsbox
+  title: LUKsbox
+  category: other
+  tagline: Post-quantum, fido2, vault, privacy
+  description: Store sensitive files in the cloud, or on shared media without trusting the host. LUKSbox is a Rust-based encrypted-container tool with passphrase, FIDO2 (YubiKey, Titan, Nitrokey, Windows Hello), TPM 2.0, and hybrid post-quantum (ML-KEM-768 / 1024) keyslots. Mounts as a real drive on Linux, macOS, and Windows.
+  homepage: luksbox.penthertz.com/
+  repository: github.com/PentHertz/LUKSbox
+  license: Apache-2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
