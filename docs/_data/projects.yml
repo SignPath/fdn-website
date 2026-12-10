@@ -1070,6 +1070,15 @@
   repository: github.com/tariknz/irdashies
   license: MIT
   
+- id: JAVIS-OS
+  title: JAVIS OS
+  category: ai-tools
+  tagline: Your AI workforce. Never miss the best AI.
+  description: "JAVIS OS is an open source, self-hosted AI assistant. It turns Claude, ChatGPT, Gemini, Grok and other models into one workforce that runs on the user's own computer or server, with shared memory, tools through the Model Context Protocol, scheduled jobs and chat channels. There is no JAVIS OS cloud service and no account: all data stays on the user's machine. It is written in Python, MIT licensed, and developed in the open on GitHub."
+  homepage: javisos.com
+  repository: github.com/blogminhquy/javis-os
+  license: MIT
+
 - id: JD-GUI-DUO
   title: JD-GUI-DUO
   category: developer-tools
