@@ -930,6 +930,16 @@
   repository: github.com/squidowl/halloy
   license: GPL-3.0-only
   
+- id: HeidiSQL
+  title: HeidiSQL
+  category: developer-tools
+  tagline: Database administration made easy
+  description: Desktop tool for developers and DBAs who live in SQL all day. Connect to MariaDB, MySQL, PostgreSQL, Microsoft SQL Server, SQLite, Interbase and Firebird from one clean, fast GUI. Browse and edit data, design and refactor tables, run and save queries, and quickly fix issues.
+  homepage: www.heidisql.com
+  repository: github.com/HeidiSQL/HeidiSQL/tree/lazarus
+  license: GPL-2.0-only
+  wikipedia: en.wikipedia.org/wiki/HeidiSQL
+
 - id: HellbombScript
   title: HellbombScript
   category: gaming
