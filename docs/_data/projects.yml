@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: OpenSquilla
+  title: OpenSquilla
+  category: ai-tools
+  tagline: A token-efficient microkernel AI agent for CLI, Web UI, and chat channels.
+  description: OpenSquilla is an Apache-2.0 open-source, token-efficient microkernel AI agent. A local gateway routes turns through provider adapters, sandboxing, persistent memory, built-in tools, and shared desktop, Web UI, and CLI entry points.
+  homepage: opensquilla.ai/
+  repository: github.com/opensquilla/opensquilla
+  license: Apache-2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
