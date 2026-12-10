@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Open-Science
+  title: Open Science
+  category: science
+  tagline: The open-source AI research workbench with scientific AI agents
+  description: Open Science is an open-source, local-first, model-agnostic AI research workbench with scientific AI agents for reproducible research and discovery. Built for researchers, it runs on your own computer (macOS, Windows, Linux). Create a project, describe a task in plain language, and let the AI agent read files, run Python and R code, search the web, call scientific data connectors, and return reproducible reports, tables, and figures linked to an inspectable activity history in one workspace.
+  homepage: www.aipoch.com
+  repository: github.com/aipoch/open-science
+  license: Apache-2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
