@@ -1043,6 +1043,16 @@
   wikipedia: en.wikipedia.org/wiki/International_Chemical_Identifier
   license: MIT
 
+- id: Infenrux-Engine
+  title: Infenrux Engine
+  category: gaming
+  tagline: Infernux is an open-source game engine combining a native C++ runtime with a Python layer for gameplay and tools.
+  description: Infernux is an open-source game engine for building and experimenting with real-time games. It combines a native C++ runtime with Python-based gameplay and editor tooling, and is developed as an independent project focused on accessible iteration and extensibility.
+  homepage: infernux-engine.com/
+  repository: github.com/ChenlizheMe/Infernux
+  license: MIT
+  wikipedia: infernux-engine.com/wiki/site/zh/api/index.html
+
 - id: Inkeys
   title: Inkeys
   category: productivity
