@@ -911,6 +911,15 @@
   repository: github.com/graphia-app/graphia
   license: GPL-3.0-only
 
+- id: Groestlcoin
+  title: Groestlcoin
+  category: other
+  tagline: Groestlcoin is an open-source, cryptocurrency optimized for fast, secure, and energy-efficient peer-to-peer payments.
+  description: Groestlcoin is an open-source cryptocurrency project focused on providing fast, secure, and accessible digital payments for everyone. The project develops and maintains a decentralized peer-to-peer payment network, along with supporting wallet software and infrastructure for multiple platforms. Groestlcoin emphasizes transparency, community-driven development, strong cryptographic security, and long-term sustainability within the open-source ecosystem.
+  homepage: www.groestlcoin.org/
+  repository: github.com/groestlcoin/groestlcoin
+  license: MIT
+
 - id: gruepr
   title: gruepr
   category: educational
