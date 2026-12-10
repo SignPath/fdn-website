@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Project-Lotus
+  title: Project Lotus
+  category: gaming
+  tagline: A popular host-only Among Us mod which adds new features, roles, and general content.
+  description: "Project: Lotus is a host-only Among Us mod which adds new content to the Among Us base game. It features content from games such as Town of Salem, as well as many unique features not seen in other mods. It also has an extensive developer API, allowing people to extend the mod's features through addons, which are mini-mods written in C#."
+  homepage: lotusau.top/
+  repository: github.com/Lotus-AU/LotusContinued
+  license: GPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
