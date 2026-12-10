@@ -108,6 +108,16 @@
   repository: github.com/AstroImageJ/astroimagej
   license: GPL-3.0-only  
 
+- id: Aurora-RGB
+  title: Aurora-RGB
+  category: other
+  tagline: Universal RGB control & software integration
+  description: RGB control across many brands;game, software & system integration
+  homepage: project-aurora.com/
+  repository: github.com/Aurora-RGB/Aurora
+  license: MIT
+  wikipedia: project-aurora.com/Docs/
+
 - id: auto-mcs
   title: auto-mcs
   category: gaming
