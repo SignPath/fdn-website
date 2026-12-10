@@ -739,6 +739,15 @@
   repository: github.com/flowsurface-rs/flowsurface
   license: GPL-3.0-only
 
+- id: FluxDown
+  title: FluxDown
+  category: productivity
+  tagline: Downloads, Supercharged. A blazing fast, multi-protocol download manager — the free & open-source IDM alternative.
+  description: FluxDown is a Rust-powered, multi-protocol download manager (a free, open-source IDM alternative). It supports HTTP/HTTPS, FTP, BitTorrent (DHT/UPnP/magnet), eD2K, and HLS/DASH streaming, with IDM-style dynamic multi-threaded segmentation, full SQLite-backed resume, token-bucket speed control, and a Chrome/Edge/Firefox browser extension with a three-layer download interception engine. The UI is built with Flutter (shadcn-style widgets) and the download engine with Rust + Tokio. Free forever, no ads, no tracking, no account, local-first.
+  homepage: fluxdown.zerx.dev
+  repository: github.com/zerx-lab/FluxDown
+  license: AGPL-3.0-only
+
 - id: FlyEnv
   title: FlyEnv
   category: developer-tools
