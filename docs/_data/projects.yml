@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: OpenAlice
+  title: OpenAlice
+  category: other
+  tagline: Opensource Agent-Native Trading Workspace
+  description: OpenAlice turns trading into a coding task — a workspace, files, version control — so the agent CLI you already pay for can research, decide, and execute. Bring your own;swap it anytime.
+  homepage: github.com/TraderAlice/OpenAlice
+  repository: github.com/TraderAlice/OpenAlice
+  license: AGPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
