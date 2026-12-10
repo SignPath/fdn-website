@@ -630,6 +630,15 @@
   repository: github.com/etlegacy/etlegacy/
   license: GPL-3.0-only
 
+- id: EverythingToolbar
+  title: EverythingToolbar
+  category: productivity
+  tagline: Everything integration for the Windows taskbar.
+  description: EverythingToolbar integrates Everything’s fast file search directly into the Windows taskbar, making local files, folders, and apps instantly searchable from a native-feeling taskbar search box.
+  homepage: github.com/srwi/EverythingToolbar
+  repository: github.com/srwi/EverythingToolbar
+  license: MIT
+
 - id: ExplorerTabUtility
   title: ExplorerTabUtility
   category: productivity
