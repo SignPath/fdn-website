@@ -2872,6 +2872,15 @@
   repository: github.com/VirtualDisplay/Virtual-Display-Driver
   license: MIT
 
+- id: VirtualSpace
+  title: VirtualSpace
+  category: productivity
+  tagline: Virtual Desktop Enhancement GUI Program For Win10 & Win11
+  description: Virtual Desktop Enhancement GUI Program For Win10 & Win11
+  homepage: github.com/newlooper/VirtualSpace
+  repository: github.com/newlooper/VirtualSpace
+  license: GPL-3.0-only
+
 - id: VKey
   title: VKey
   category: productivity
