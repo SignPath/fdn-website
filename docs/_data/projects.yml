@@ -911,6 +911,15 @@
   repository: github.com/graphia-app/graphia
   license: GPL-3.0-only
 
+- id: greycard
+  title: greycard
+  category: graphics
+  tagline: A free, open-source raw photo editor for Windows, Linux, and macOS.
+  description: A cross-platform professional RAW photo editor without compromises. Fast, color-accurate, intuitive, and fabulous image quality. Powerful features, including local-only AI models.
+  homepage: greycard.org
+  repository: github.com/jessolmstead/greycard
+  license: GPL-3.0-only
+
 - id: gruepr
   title: gruepr
   category: educational
