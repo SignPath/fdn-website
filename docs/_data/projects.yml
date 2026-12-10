@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: RustNet
+  title: RustNet
+  category: developer-tools
+  tagline: See which processes are using your network, live in your terminal.
+  description: RustNet is an open-source terminal network monitor for Linux, macOS, Windows, and FreeBSD. It shows live network connections, identifies the local processes behind them when available, and displays bandwidth and protocol details to help developers and system administrators troubleshoot network activity.
+  homepage: github.com/domcyrus/rustnet
+  repository: github.com/domcyrus/rustnet
+  license: Apache-2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
