@@ -589,6 +589,15 @@
   repository: github.com/Gdalik/EarQuiz_Frequencies
   license: GPL-3.0-only
 
+- id: edumfa-credential-provider
+  title: edumfa-credential-provider
+  category: other
+  tagline: Login to Microsoft Windows with eduMFA
+  description: The eduMFA Credential Provider adds multifactor authentication to the Windows Desktop or Server login. The Credential Provider communicates with the eduMFA authentication system via REST API. eduMFA is an open source two factor authentication system for academic institutions.
+  homepage: github.com/eduMFA/edumfa-credential-provider
+  repository: github.com/eduMFA/edumfa-credential-provider
+  license: Apache-2.0
+
 - id: Endless-Host-Roles
   title: Endless Host Roles
   category: gaming
