@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: mStream
+  title: mStream
+  category: audio
+  tagline: The easiest music server to setup
+  description: A simple music streaming server with great cross platform support
+  homepage: mstream.io
+  repository: github.com/IrosTheBeggar/mStream
+  license: GPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
