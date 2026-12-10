@@ -776,6 +776,15 @@
   repository: github.com/FufuLauncher/FufuLauncher
   license: MIT
   
+- id: GabNetStats
+  title: GabNetStats
+  category: other
+  tagline: Network activity indicator is back!
+  description: GabNetStats is a handy swiss-knife tool for managing your network interfaces and showing and statistics. Featuring an old-school but very missed blinking network status icon in the system tray, network traffic graph, and advanced network statistics.
+  homepage: github.com/gabsoftware/GabNetStats
+  repository: github.com/gabsoftware/GabNetStats
+  license: LGPL-3.0-only
+
 - id: GameSentenceMiner
   title: GameSentenceMiner
   category: gaming
