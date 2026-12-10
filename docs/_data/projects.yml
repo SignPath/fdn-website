@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Mercury-HF-Modem
+  title: Mercury HF Modem
+  category: other
+  tagline: Mercury is a modem for Short Waves
+  description: Mercury is a Digital Radio OFDM protocol for HF broadcast and peer-to-peer ARQ connections with compatible TCP interfaces.
+  homepage: mercury.hermes.radio/
+  repository: github.com/Rhizomatica/mercury
+  license: GPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
