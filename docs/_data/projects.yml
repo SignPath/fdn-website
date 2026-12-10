@@ -472,6 +472,15 @@
   repository: github.com/DC-analysis/DC-tools-for-Windows/
   license: GPL-3.0-only
 
+- id: Dead-Cells-Core-Modding
+  title: Dead Cells Core Modding
+  category: gaming
+  tagline: A Modding API for Dead Cells
+  description: A Dead Cells Modding API/loader.
+  homepage: github.com/dead-cells-core-modding/core
+  repository: github.com/dead-cells-core-modding/core
+  license: MIT
+
 - id: Deadlock-Mod-Manager
   title: Deadlock Mod Manager
   category: gaming
