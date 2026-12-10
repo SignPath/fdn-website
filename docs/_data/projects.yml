@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: PhotoFlare
+  title: PhotoFlare
+  category: graphics
+  tagline: A powerful yet easy-to-use cross-platform image editor.
+  description: This is an effort to bring quick, simple but powerful image editing to the masses. Photoflare is inspired by the image editor currently only available on Microsoft Windows - PhotoFiltre. However, it will not be a straight clone. It is being built from the ground up to be much improved and cross platform too!
+  homepage: photoflare.io
+  repository: github.com/PhotoFlare/photoflare
+  license: GPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
