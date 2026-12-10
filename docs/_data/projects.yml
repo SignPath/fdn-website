@@ -7,6 +7,15 @@
   repository: github.com/0install/0install-win
   license: LGPL-3.0-only
 
+- id: 1C-Platform-Tools
+  title: 1C-Platform Tools
+  category: developer-tools
+  tagline: Visual Studio Code tooling for the 1C:Enterprise and OneScript development ecosystem.
+  description: "1C: Platform Tools is an open-source Visual Studio Code extension that streamlines development for the 1C:Enterprise platform and the OneScript scripting language. It provides project scaffolding, dependency management, test execution, code navigation and debugging support, helping 1C developers work within a modern editor. The project is MIT-licensed and distributed through the Visual Studio Marketplace and Open VSX."
+  homepage: marketplace.visualstudio.com/items?itemName=yellow-hammer.1c-platform-tools
+  repository: github.com/yellow-hammer/vscode-1c-platform-tools
+  license: MIT
+
 - id: Aily-Blockly
   title: Aily Blockly
   category: developer-tools
