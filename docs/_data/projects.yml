@@ -154,6 +154,16 @@
   repository: github.com/skyline69/balatro-mod-manager
   license: GPL-3.0-only
 
+- id: Bambuddy
+  title: Bambuddy
+  category: other
+  tagline: selfhosted self-hosted gcode 3d-printing 3d-printer 3dprinting bambu filament filamentadmin bambulab bambu-studio 3mf-files
+  description: Your Bambu Lab. No Cloud. Your Rules. Self-hosted command center for Bambu Lab — from one A1 to a 40-printer farm.
+  homepage: bambuddy.cool
+  repository: github.com/maziggy/bambuddy
+  license: AGPL-3.0-only
+  wikipedia: wiki.bambuddy.cool
+
 - id: barcodrod.io
   title: barcodrod.io
   category: productivit
