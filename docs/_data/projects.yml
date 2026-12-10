@@ -517,6 +517,15 @@
   repository: github.com/Drommedhar/DlssUpdater
   license: MIT
 
+- id: DM-NOTE
+  title: DM NOTE
+  category: gaming
+  tagline: Real-time keyboard input visualizer and overlay for rhythm game players and streamers
+  description: DM NOTE is an open-source desktop application that visualizes keyboard input in real time. Rhythm game players and live streamers use it to display fully customizable key overlays with press effects, per-key counters, KPS statistics, graphs, and falling-note animations. The overlay can be shown directly on screen or embedded into streaming software such as OBS Studio through a built-in browser-source bridge. DM NOTE is built with Tauri (Rust backend, web frontend), ships as a portable Windows executable and a macOS app, and is licensed under GPL-3.0
+  homepage: dmnote.app/
+  repository: github.com/DmNote-App/DmNote
+  license: GPL-3.0-only
+
 - id: dnGrep
   title: dnGrep
   category: productivity
