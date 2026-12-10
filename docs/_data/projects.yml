@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Mouzi
+  title: Mouzi
+  category: productivity
+  tagline: Your downloads, tamed.
+  description: A free, privacy-first automatic file organizer that quietly sorts your Downloads folder from the system tray.
+  homepage: mouzi.cc/
+  repository: github.com/hsr88/mouzi
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
