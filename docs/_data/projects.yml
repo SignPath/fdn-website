@@ -2844,6 +2844,15 @@
   repository: github.com/ValveResourceFormat/ValveResourceFormat
   license: MIT
 
+- id: TypeWhisper-for-Windows
+  title: TypeWhisper for Windows
+  category: productivity
+  tagline: Open-source speech-to-text and AI text processing for Windows.
+  description: "The project is part of the TypeWhisper open-source ecosystem on GitHub. The Windows repository is public and GPLv3-licensed: https://github.com/TypeWhisper/typewhisper-win As of May 20, 2026, the Windows repository shows 120 stars, 15 forks, 104 releases, and 74,277 release asset downloads. Stable Windows releases are distributed through GitHub Releases: https://github.com/TypeWhisper/typewhisper-win/releases/latest TypeWhisper also has an established related macOS open-source project in the same GitHub organization with 1,207 stars and 79 forks: https://github.com/TypeWhisper/typewhisper-mac The Windows repository includes public build/test instructions, GitHub Actions release workflows, a privacy policy, and a code signing policy."
+  homepage: github.com/TypeWhisper/typewhisper-win
+  repository: github.com/TypeWhisper/typewhisper-win
+  license: GPL-3.0-only
+
 - id: Vibepollo
   title: Vibepollo
   category: gaming
