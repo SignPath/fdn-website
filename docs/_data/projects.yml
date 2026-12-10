@@ -1342,6 +1342,16 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Snap.Hutao.Remastered
+  title: Snap.Hutao.Remastered
+  category: gaming
+  tagline: Multifunctional Open-source Genshin Impact Toolkit 🧰
+  description: A Multifunctional Open-source Genshin Impact Toolkit 🧰 Which is Designed for Better Game Performance
+  homepage: snaphutaorp.org
+  repository: github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered
+  license: MIT
+  wikipedia: snaphutaorp.org/en/menu
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
