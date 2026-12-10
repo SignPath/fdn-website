@@ -2743,6 +2743,15 @@
   repository: github.com/mapeditor/tiled
   license: GPL-2.0-only
 
+- id: TikZ-Editor
+  title: TikZ Editor
+  category: graphics
+  tagline: WYSIWYG editor for TikZ diagrams in LaTeX
+  description: A WYSIWYG editor that can be used to design scientific figures for LaTeX papers using the TikZ package. The app features parallel a source editor and an editable canvas, with the two views staying in sync. It allows repositioning and resizing elements by dragging, creating new elements using tools, and has many convenience features like grouping, an inspector, and alignment tools. This simplifies the design process compared to writing the figure fully manually, in particular when it comes to making alignment look good.
+  homepage: tikz.dev/editor/
+  repository: github.com/DominikPeters/tikz-editor/
+  license: MIT
+
 - id: Tokensave
   title: Tokensave
   category: developer-tools
