@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Nock
+  title: Nock
+  category: productivity
+  tagline: A tiny native notch and top bar for Windows 10/11, written in Rust in about 1 MB.
+  description: Nock is a free, MIT-licensed notch and top bar for Windows 10/11. It shows media, timers, system controls and shortcuts at the top edge of the screen. It’s written in Rust with no Electron or webview, ships as a small portable .exe or installer, and has a Linux preview.
+  homepage: nock.akhileshvarute.me/
+  repository: github.com/Akhilesh-Varute/Nock
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
