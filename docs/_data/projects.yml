@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: MahApps.Metro
+  title: MahApps.Metro
+  category: developer-tools
+  tagline: WPF XAML UI OSS
+  description: A toolkit for creating awesome WPF applications. Lots of goodness out-of-the box.
+  homepage: mahapps.com/
+  repository: github.com/MahApps/MahApps.Metro
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
