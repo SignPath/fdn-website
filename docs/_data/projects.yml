@@ -16,6 +16,15 @@
   repository: github.com/ailyProject/aily-blockly
   license: GPL-3.0-only
 
+- id: Alphacode
+  title: Alphacode
+  category: ai-tools
+  tagline: Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.
+  description: Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.
+  homepage: alphacli.github.io/
+  repository: github.com/dragonked2/alphacode
+  license: MIT
+
 - id: Amiberry
   title: Amiberry
   category: gaming
