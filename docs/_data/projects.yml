@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Pulse
+  title: Pulse
+  category: developer-tools
+  tagline: Monitoring for Proxmox, Docker, Kubernetes, TrueNAS, and vSphere that watches your infrastructure so you do not have to.
+  description: Pulse is an open-source infrastructure monitoring platform for homelabs, system administrators, internal IT teams, and service providers. It unifies health, metrics, alerts, recovery visibility, and agent-based telemetry across Proxmox, Docker, Kubernetes, TrueNAS, vSphere, and standalone machines.
+  homepage: pulserelay.pro
+  repository: github.com/rcourtman/Pulse
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
