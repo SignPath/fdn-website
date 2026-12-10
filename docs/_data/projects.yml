@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: MobiFlight
+  title: MobiFlight
+  category: gaming
+  tagline: MobiFlight is a free, open-source project built for flight sim enthusiasts.
+  description: MobiFlight is the free, open-source solution for bringing your flight sim controllers together in one place.
+  homepage: mobiflight.com
+  repository: github.com/MobiFlight/MobiFlight-Connector
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
