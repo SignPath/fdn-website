@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Stemdeck
+  title: Stemdeck
+  category: audio
+  tagline: Local AI audio stem separation — isolate vocals, drums, bass, guitar, piano, and other tracks from any song, privately on your own machine.
+  description: StemDeck is a free, open-source audio stem separator that runs entirely on your local machine. Users paste a YouTube URL or drop an MP3/WAV file, and StemDeck uses the Demucs neural network model to split the audio into up to six stems — vocals, drums, bass, guitar, piano, and other. Results are presented in a DAW-inspired browser interface with waveform visualization, per-stem playback control, BPM/key/loudness analysis, and stem download. No audio is sent to any external server. StemDeck ships as a self-contained Windows portable app that bundles Python, FFmpeg, and the Demucs model, requiring no installation or technical setup from the user.
+  homepage: github.com/thcp/stemdeck
+  repository: github.com/thcp/stemdeck
+  license: AGPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
