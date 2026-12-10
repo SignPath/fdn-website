@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: MaaNTE
+  title: MaaNTE
+  category: gaming
+  tagline: A tool designed to simplify gameplay in Neverness to Everness by simulating regular interaction actions.
+  description: This software is a third-party tool designed to simplify gameplay in Neverness to Everness by simulating regular interaction actions. This project complies with relevant laws and regulations. It aims to reduce repetitive operations for users, does not disrupt game balance or provide unfair advantages, and will never modify any game files or data.
+  homepage: github.com/1bananachicken/MaaNTE
+  repository: github.com/1bananachicken/MaaNTE
+  license: AGPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
