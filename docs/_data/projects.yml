@@ -3084,6 +3084,15 @@
   repository: github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon
   license: GPL-3.0-only
 
+- id: ZenTimings
+  title: ZenTimings
+  category: other
+  tagline: A free, simple and lightweight app for monitoring memory parameters on Ryzen platform.
+  description: ZenTimings shows memory timings, voltages, Infinity Fabric, Memory Controller clocks and other various parameters on AMD Zen platforms in a compact interface.
+  homepage: zentimings.com/
+  repository: github.com/irusanov/ZenTimings
+  license: GPL-3.0-only
+
 - id: Zephyr
   title: Zephyr
   category: productivity
