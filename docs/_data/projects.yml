@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Open-Multiplayer
+  title: Open Multiplayer
+  category: gaming
+  tagline: "A brand new multiplayer mod for Grand Theft Auto: San Andreas that is fully backwards compatible with San Andreas Multiplayer."
+  description: "Open Multiplayer (open.mp) is an open-source multiplayer platform for Grand Theft Auto: San Andreas, built as a modern and backward-compatible successor to SA-MP, with support for custom servers, game modes, scripts, plugins, and improved performance, security, and features. Currently we publish two projects, one for the server side and one for clients. I'll link both below: Server: https://github.com/openmultiplayer/open.mp Launcher: https://github.com/openmultiplayer/launcher We need signing certs for the launcher part, servers are handled by server developers and tech savvy people so they know how to handle programs that are not signed, while launchers are used mainly by normal/regular players who are annoyed by the warnings. Our launcher project, at this point, basically launches the game and injects the old, abandoned, project named SA-MP (San Andreas Multiplayer) until we finish the client project ourselves, so we can completely replace usage of SA-MP files too. Those SA-MP files (completely untouched and unmodified) are closed source sadly, it contains 2 dll files (one is from \"bass\" project for audio processing and the other is samp.dll). But our own launcher itself is completely open source and available on the repository."
+  homepage: open.mp/
+  repository: github.com/openmultiplayer/launcher
+  license: MPL 2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
