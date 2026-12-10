@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Mini-Diarium
+  title: Mini Diarium
+  category: productivity
+  tagline: A local-only journal with serious encryption. Free, open source, and never touches the internet.
+  description: "Mini Diarium is a journaling app that keeps every entry encrypted on your own machine. It doesn't connect to the internet, doesn't sync to a cloud, and doesn't collect analytics. You write, the app encrypts what you wrote, and that's the end of the story: no account to create, no server to trust, no data leaving your computer. The project exists for people who want a private place to write and don't want to think twice about who else might read it."
+  homepage: mini-diarium.com/
+  repository: github.com/fjrevoredo/mini-diarium
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
