@@ -2980,6 +2980,15 @@
   repository: github.com/WLJSTeam/wolfram-js-frontend
   license: GPL-3.0-only
 
+- id: Worktrunk
+  title: Worktrunk
+  category: developer-tools
+  tagline: Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
+  description: Worktrunk is a CLI for git worktree management, designed for running AI agents in parallel. Worktrunk's three core commands make worktrees as easy as branches. Plus, Worktrunk has a bunch of quality-of-life features to simplify working with many parallel changes, including hooks to automate local workflows.
+  homepage: worktrunk.dev
+  repository: github.com/max-sixty/worktrunk/
+  license: Apache-2.0
+
 - id: Wox
   title: Wox
   category: productivity
