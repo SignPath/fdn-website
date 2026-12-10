@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: SlothClash
+  title: SlothClash
+  category: other
+  tagline: A cross-platform desktop GUI client for Mihomo (Clash Meta), built with Wails, Go, and React.
+  description: Sloth Clash is a GPL-3.0 open-source desktop client for Mihomo (Clash Meta). It provides a graphical interface for managing profiles, proxies, rules, and advanced configuration workflows, with desktop builds for Windows, macOS, and Linux. The project is implemented with Wails, Go, and React, and aims to provide a modern, maintainable desktop experience for the Clash/Mihomo ecosystem.
+  homepage: github.com/Nemu-x/SlothClash
+  repository: github.com/Nemu-x/SlothClash
+  license: GPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
