@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: openwong2kim-wmux
+  title: openwong2kim-wmux
+  category: developer-tools
+  tagline: A native Windows terminal multiplexer for running multiple AI coding agents side by side — with built-in browser automation and a Model Context Protocol bridge, no WSL required.
+  description: "wmux is an open-source terminal multiplexer for Windows, built for developers who run AI coding agents such as Claude Code, Codex CLI, and Gemini CLI. It splits, tabs, and persists multiple terminal sessions natively on Windows (via ConPTY, without WSL), and adds an agent-aware layer: a built-in browser the agent can drive through the Chrome DevTools Protocol, an auto-registering Model Context Protocol server, and agent-to-agent coordination. A background daemon keeps sessions alive across app restarts and reboots. The goal is to make running and coordinating several AI agents on Windows a reliable, first-class workflow."
+  homepage: wmux.app/
+  repository: github.com/openwong2kim/wmux
+  license: MIT
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
