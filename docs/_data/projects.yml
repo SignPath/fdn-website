@@ -7,6 +7,15 @@
   repository: github.com/0install/0install-win
   license: LGPL-3.0-only
 
+- id: 8Crafter-Bedrock-World-Editor
+  title: 8Crafter Bedrock World Editor
+  category: gaming
+  tagline: An NBT and LevelDB editor for Minecraft Bedrock Edition.
+  description: Bedrock World Editor is an app that allows you to edit the NBT and LevelDB of your Minecraft Bedrock Edition worlds.
+  homepage: wiki.8crafter.com/bwe/
+  repository: github.com/8Crafter-Studios/Bedrock-World-Editor
+  license: MIT
+
 - id: Aily-Blockly
   title: Aily Blockly
   category: developer-tools
