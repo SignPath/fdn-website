@@ -290,6 +290,15 @@
   repository: nexte.st
   license: Apache-2.0
 
+- id: Carvera-Community-Controller
+  title: Carvera Community Controller
+  category: other
+  tagline: Community developed Carvera CNC control software
+  description: A Community fork of the Control software for the Makera CNC machines that has features and fixes above and beyond what is available from the OEM. The software transforms the machine from a simple CNC for beginners to a serious platform for R&D and small scale manufacturing. Adding capabilities such as 3D Probing, Pendant hardware support, Macros, Multi-Workspace support, and various software-based compensations for imperfect tooling.
+  homepage: carvera-community.gitbook.io/
+  repository: github.com/Carvera-Community/Carvera_Controller
+  license: GPL-2.0-only
+
 - id: catime
   title: catime
   category: productivity
