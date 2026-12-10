@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: Oryxis
+  title: Oryxis
+  category: developer-tools
+  tagline: A modern SSH client built entirely in Rust
+  description: Oryxis is a desktop SSH client with a modern UI, an encrypted vault for credentials, Cloud providers features and much more.
+  homepage: oryxis.app/
+  repository: github.com/wilsonglasser/oryxis
+  license: AGPL-3.0-only
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
