@@ -630,6 +630,15 @@
   repository: github.com/etlegacy/etlegacy/
   license: GPL-3.0-only
 
+- id: Evanovar-Roblox-Account-Manager
+  title: Evanovar Roblox Account Manager
+  category: gaming
+  tagline: An open-source Windows application for organizing Roblox accounts and managing multiple game sessions.
+  description: Evanovar Roblox Account Manager is a free, open-source Windows desktop application that helps user organize their Roblox accounts and manage game sessions through one interface. It provides encrypted local account storage, account organization, game launching, and session management. The project is independently maintained and welcomes community contributions, with its source code and development history publicly available.
+  homepage: www.evanovarram.com/
+  repository: github.com/evanovar/RobloxAccountManager
+  license: GPL-3.0-only
+
 - id: ExplorerTabUtility
   title: ExplorerTabUtility
   category: productivity
