@@ -1342,6 +1342,15 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: QelectroTech
+  title: QelectroTech
+  category: graphics
+  tagline: It is a libre and open source desktop application to create diagrams and schematics.
+  description: QElectroTech, or QET in short, is a libre and open source desktop application to create diagrams and schematics. The software is primarily intended to create electrical documentation but it can also be used to draw any kinds of diagrams, such as those made in pneumatics, hydraulics, process industries, electronics... Generally speaking, QET is a CAD/CAE editor focusing on schematics drawing features. This means that there are no embedded simulating or calculating functionalities and it is not planned to implement them. The main goal of the developers is to provide a libre, easy to use and effective software for schematics drawing purposes.
+  homepage: qelectrotech.org/
+  repository: github.com/qelectrotech/qelectrotech-source-mirror
+  license: GPL-2.0
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
