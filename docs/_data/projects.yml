@@ -1342,6 +1342,16 @@
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
 
+- id: SWI-Prolog
+  title: SWI-Prolog
+  category: developer-tools
+  tagline: Comprehensive Prolog implementation
+  description: SWI-Prolog is a mature, open-source implementation of the Prolog programming language, originally released in 1987 and continuously developed since. Written in C11 and Prolog, it runs on Linux, macOS, Windows, the BSDs, other POSIX systems, and in the browser via WebAssembly. Distributed under the BSD-2-Clause license, it extends standard Prolog with multi-threading, tabling (SLG resolution), constraint programming (CLP(FD), CLP(B), CLP(Q,R)), an SSL-secured HTTP server and client, an RDF store, a Foreign Language Interface to C/C++/Java/Python, the XPCE GUI toolkit, and an integrated development environment. SWI-Prolog is used worldwide in teaching, research, and industry for applications ranging from natural-language processing, knowledge representation, and semantic-web data to software verification, business-rule engines, legal and medical reasoning, and machine learning (ILP and probabilistic logic programming). It is maintained by a small core team with contributions from a broad open-source community, and is supported commercially by SWI-Prolog Solutions b.v.
+  homepage: www.swi-prolog.org
+  repository: github.com/SWI-Prolog/swipl-devel
+  license: BSD-2-Clause
+  wikipedia: en.wikipedia.org/wiki/SWI-Prolog
+
 - id: The-Logfile-Navigator
   title: lnav
   category: developer-tools
