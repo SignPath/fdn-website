@@ -145,6 +145,15 @@
   wikipedia: en.wikipedia.org/wiki/Avogadro_(software)
   license: BSD-3-Clause
 
+- id: Axolotl-Launcher
+  title: Axolotl Launcher
+  category: gaming
+  tagline: A free, open-source, cross-platform Minecraft launcher for managing Minecraft instances and content.
+  description: Axolotl Launcher is an independent desktop client for Minecraft. It provides a graphical interface for managing Minecraft instances, modpacks, mods, resource packs, shaders, screenshots, servers, and Microsoft or offline accounts. The desktop launcher is developed by Mystic Stars and released under the GPL-3.0-only license for Windows, macOS, and Linux. It uses the public Modrinth API and does not depend on Modrinth's private services.
+  homepage: www.axlmc.org/
+  repository: github.com/Mystic-Stars/Axolotl
+  license: GPL-3.0-only
+
 - id: Balatro-Mod-Manager
   title: Balatro Mod Manager
   category: gaming
