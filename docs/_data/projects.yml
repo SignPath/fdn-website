@@ -7,6 +7,24 @@
   repository: github.com/0install/0install-win
   license: LGPL-3.0-only
 
+- id: 1C-Platform-Tools
+  title: 1C-Platform Tools
+  category: developer-tools
+  tagline: Visual Studio Code tooling for the 1C:Enterprise and OneScript development ecosystem.
+  description: "1C: Platform Tools is an open-source Visual Studio Code extension that streamlines development for the 1C:Enterprise platform and the OneScript scripting language. It provides project scaffolding, dependency management, test execution, code navigation and debugging support, helping 1C developers work within a modern editor. The project is MIT-licensed and distributed through the Visual Studio Marketplace and Open VSX."
+  homepage: marketplace.visualstudio.com/items?itemName=yellow-hammer.1c-platform-tools
+  repository: github.com/yellow-hammer/vscode-1c-platform-tools
+  license: MIT
+
+- id: 8Crafter-Bedrock-World-Editor
+  title: 8Crafter Bedrock World Editor
+  category: gaming
+  tagline: An NBT and LevelDB editor for Minecraft Bedrock Edition.
+  description: Bedrock World Editor is an app that allows you to edit the NBT and LevelDB of your Minecraft Bedrock Edition worlds.
+  homepage: wiki.8crafter.com/bwe/
+  repository: github.com/8Crafter-Studios/Bedrock-World-Editor
+  license: MIT
+
 - id: Aily-Blockly
   title: Aily Blockly
   category: developer-tools
@@ -15,6 +33,15 @@
   homepage: aily.pro/
   repository: github.com/ailyProject/aily-blockly
   license: GPL-3.0-only
+
+- id: Alphacode
+  title: Alphacode
+  category: ai-tools
+  tagline: Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.
+  description: Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.
+  homepage: alphacli.github.io/
+  repository: github.com/dragonked2/alphacode
+  license: MIT
 
 - id: Amiberry
   title: Amiberry
@@ -108,6 +135,25 @@
   repository: github.com/AstroImageJ/astroimagej
   license: GPL-3.0-only  
 
+- id: aTrain
+  title: aTrain
+  category: audio
+  tagline: Offline transcription of speech recordings
+  description: "aTrain is a tool for automatically transcribing speech recordings utilizing state-of-the-art machine learning models without uploading any data. It was developed by researchers at the Business Analytics and Data Science-Center at the University of Graz and tested by researchers from the Know-Center Graz. Features include: Automatic speech-to-text transcription Speaker diarization GPU acceleration with CUDA support Export transcriptions in various formats, including MAXQDA, ATLAS.ti and nVivo compatible output, Completely offline - all processing done locally"
+  homepage: business-analytics.uni-graz.at/de/forschung/atrain/
+  repository: github.com/aTrainTranscription/aTrain
+  license: AGPL-3.0-only
+
+- id: Aurora-RGB
+  title: Aurora-RGB
+  category: other
+  tagline: Universal RGB control & software integration
+  description: RGB control across many brands;game, software & system integration
+  homepage: project-aurora.com/
+  repository: github.com/Aurora-RGB/Aurora
+  license: MIT
+  wikipedia: project-aurora.com/Docs/
+
 - id: auto-mcs
   title: auto-mcs
   category: gaming
@@ -145,6 +191,15 @@
   wikipedia: en.wikipedia.org/wiki/Avogadro_(software)
   license: BSD-3-Clause
 
+- id: Axolotl-Launcher
+  title: Axolotl Launcher
+  category: gaming
+  tagline: A free, open-source, cross-platform Minecraft launcher for managing Minecraft instances and content.
+  description: Axolotl Launcher is an independent desktop client for Minecraft. It provides a graphical interface for managing Minecraft instances, modpacks, mods, resource packs, shaders, screenshots, servers, and Microsoft or offline accounts. The desktop launcher is developed by Mystic Stars and released under the GPL-3.0-only license for Windows, macOS, and Linux. It uses the public Modrinth API and does not depend on Modrinth's private services.
+  homepage: www.axlmc.org/
+  repository: github.com/Mystic-Stars/Axolotl
+  license: GPL-3.0-only
+
 - id: Balatro-Mod-Manager
   title: Balatro Mod Manager
   category: gaming
@@ -153,6 +208,16 @@
   homepage: balatro-mod-manager.dasguney.com/
   repository: github.com/skyline69/balatro-mod-manager
   license: GPL-3.0-only
+
+- id: Bambuddy
+  title: Bambuddy
+  category: other
+  tagline: selfhosted self-hosted gcode 3d-printing 3d-printer 3dprinting bambu filament filamentadmin bambulab bambu-studio 3mf-files
+  description: Your Bambu Lab. No Cloud. Your Rules. Self-hosted command center for Bambu Lab — from one A1 to a 40-printer farm.
+  homepage: bambuddy.cool
+  repository: github.com/maziggy/bambuddy
+  license: AGPL-3.0-only
+  wikipedia: wiki.bambuddy.cool
 
 - id: barcodrod.io
   title: barcodrod.io
@@ -289,6 +354,15 @@
   homepage: github.com/nextest-rs/nextest
   repository: nexte.st
   license: Apache-2.0
+
+- id: Carvera-Community-Controller
+  title: Carvera Community Controller
+  category: other
+  tagline: Community developed Carvera CNC control software
+  description: A Community fork of the Control software for the Makera CNC machines that has features and fixes above and beyond what is available from the OEM. The software transforms the machine from a simple CNC for beginners to a serious platform for R&D and small scale manufacturing. Adding capabilities such as 3D Probing, Pendant hardware support, Macros, Multi-Workspace support, and various software-based compensations for imperfect tooling.
+  homepage: carvera-community.gitbook.io/
+  repository: github.com/Carvera-Community/Carvera_Controller
+  license: GPL-2.0-only
 
 - id: catime
   title: catime
@@ -472,6 +546,15 @@
   repository: github.com/DC-analysis/DC-tools-for-Windows/
   license: GPL-3.0-only
 
+- id: Dead-Cells-Core-Modding
+  title: Dead Cells Core Modding
+  category: gaming
+  tagline: A Modding API for Dead Cells
+  description: A Dead Cells Modding API/loader.
+  homepage: github.com/dead-cells-core-modding/core
+  repository: github.com/dead-cells-core-modding/core
+  license: MIT
+
 - id: Deadlock-Mod-Manager
   title: Deadlock Mod Manager
   category: gaming
@@ -489,6 +572,15 @@
   homepage: esengine.github.io/DeepSeek-Reasonix
   repository: github.com/esengine/DeepSeek-Reasonix
   license: MIT
+
+- id: DisplayMagician
+  title: DisplayMagician
+  category: productivity
+  tagline: DisplayMagician is an open source tool for automatically configuring your displays and sound for a game or application from a single Windows Shortcut.
+  description: DisplayMagician is an open source tool for automatically configuring your displays and sound for a game or application from a single Windows Shortcut. DisplayMagician is designed to change your display profile, change audio devices, start extra programs and then run the game or application you want. It will even reset things back to the way they were for you once you've closed the game or application!
+  homepage: displaymagician.littlebitbig.com/
+  repository: github.com/terrymacdonald/DisplayMagician
+  license: GPL-3.0-only
 
 - id: Ditto
   title: Ditto
@@ -516,6 +608,15 @@
   homepage: github.com/Drommedhar/DlssUpdater
   repository: github.com/Drommedhar/DlssUpdater
   license: MIT
+
+- id: DM-NOTE
+  title: DM NOTE
+  category: gaming
+  tagline: Real-time keyboard input visualizer and overlay for rhythm game players and streamers
+  description: DM NOTE is an open-source desktop application that visualizes keyboard input in real time. Rhythm game players and live streamers use it to display fully customizable key overlays with press effects, per-key counters, KPS statistics, graphs, and falling-note animations. The overlay can be shown directly on screen or embedded into streaming software such as OBS Studio through a built-in browser-source bridge. DM NOTE is built with Tauri (Rust backend, web frontend), ships as a portable Windows executable and a macOS app, and is licensed under GPL-3.0
+  homepage: dmnote.app/
+  repository: github.com/DmNote-App/DmNote
+  license: GPL-3.0-only
 
 - id: dnGrep
   title: dnGrep
@@ -589,6 +690,24 @@
   repository: github.com/Gdalik/EarQuiz_Frequencies
   license: GPL-3.0-only
 
+- id: EasyTier
+  title: EasyTier
+  category: other
+  tagline: A simple, decentralized mesh VPN with WireGuard support.
+  description: EasyTier is a simple, secure, decentralized tool for intranet penetration and remote networking, suitable for various scenarios such as remote work, remote access, and game acceleration. It requires no public IP and no complex configuration, enabling secure interconnection between devices in different locations with ease.
+  homepage: easytier.cn/en/
+  repository: github.com/EasyTier/EasyTier
+  license: LGPL-3.0-only
+
+- id: edumfa-credential-provider
+  title: edumfa-credential-provider
+  category: other
+  tagline: Login to Microsoft Windows with eduMFA
+  description: The eduMFA Credential Provider adds multifactor authentication to the Windows Desktop or Server login. The Credential Provider communicates with the eduMFA authentication system via REST API. eduMFA is an open source two factor authentication system for academic institutions.
+  homepage: github.com/eduMFA/edumfa-credential-provider
+  repository: github.com/eduMFA/edumfa-credential-provider
+  license: Apache-2.0
+
 - id: Endless-Host-Roles
   title: Endless Host Roles
   category: gaming
@@ -638,6 +757,15 @@
   homepage: www.evanovarram.com/
   repository: github.com/evanovar/RobloxAccountManager
   license: GPL-3.0-only
+
+- id: EverythingToolbar
+  title: EverythingToolbar
+  category: productivity
+  tagline: Everything integration for the Windows taskbar.
+  description: EverythingToolbar integrates Everything’s fast file search directly into the Windows taskbar, making local files, folders, and apps instantly searchable from a native-feeling taskbar search box.
+  homepage: github.com/srwi/EverythingToolbar
+  repository: github.com/srwi/EverythingToolbar
+  license: MIT
 
 - id: ExplorerTabUtility
   title: ExplorerTabUtility
@@ -748,6 +876,15 @@
   repository: github.com/flowsurface-rs/flowsurface
   license: GPL-3.0-only
 
+- id: FluxDown
+  title: FluxDown
+  category: productivity
+  tagline: Downloads, Supercharged. A blazing fast, multi-protocol download manager — the free & open-source IDM alternative.
+  description: FluxDown is a Rust-powered, multi-protocol download manager (a free, open-source IDM alternative). It supports HTTP/HTTPS, FTP, BitTorrent (DHT/UPnP/magnet), eD2K, and HLS/DASH streaming, with IDM-style dynamic multi-threaded segmentation, full SQLite-backed resume, token-bucket speed control, and a Chrome/Edge/Firefox browser extension with a three-layer download interception engine. The UI is built with Flutter (shadcn-style widgets) and the download engine with Rust + Tokio. Free forever, no ads, no tracking, no account, local-first.
+  homepage: fluxdown.zerx.dev
+  repository: github.com/zerx-lab/FluxDown
+  license: AGPL-3.0-only
+
 - id: FlyEnv
   title: FlyEnv
   category: developer-tools
@@ -785,6 +922,15 @@
   repository: github.com/FufuLauncher/FufuLauncher
   license: MIT
   
+- id: GabNetStats
+  title: GabNetStats
+  category: other
+  tagline: Network activity indicator is back!
+  description: GabNetStats is a handy swiss-knife tool for managing your network interfaces and showing and statistics. Featuring an old-school but very missed blinking network status icon in the system tray, network traffic graph, and advanced network statistics.
+  homepage: github.com/gabsoftware/GabNetStats
+  repository: github.com/gabsoftware/GabNetStats
+  license: LGPL-3.0-only
+
 - id: GameSentenceMiner
   title: GameSentenceMiner
   category: gaming
@@ -920,6 +1066,24 @@
   repository: github.com/graphia-app/graphia
   license: GPL-3.0-only
 
+- id: greycard
+  title: greycard
+  category: graphics
+  tagline: A free, open-source raw photo editor for Windows, Linux, and macOS.
+  description: A cross-platform professional RAW photo editor without compromises. Fast, color-accurate, intuitive, and fabulous image quality. Powerful features, including local-only AI models.
+  homepage: greycard.org
+  repository: github.com/jessolmstead/greycard
+  license: GPL-3.0-only
+
+- id: Groestlcoin
+  title: Groestlcoin
+  category: other
+  tagline: Groestlcoin is an open-source, cryptocurrency optimized for fast, secure, and energy-efficient peer-to-peer payments.
+  description: Groestlcoin is an open-source cryptocurrency project focused on providing fast, secure, and accessible digital payments for everyone. The project develops and maintains a decentralized peer-to-peer payment network, along with supporting wallet software and infrastructure for multiple platforms. Groestlcoin emphasizes transparency, community-driven development, strong cryptographic security, and long-term sustainability within the open-source ecosystem.
+  homepage: www.groestlcoin.org/
+  repository: github.com/groestlcoin/groestlcoin
+  license: MIT
+
 - id: gruepr
   title: gruepr
   category: educational
@@ -939,6 +1103,16 @@
   repository: github.com/squidowl/halloy
   license: GPL-3.0-only
   
+- id: HeidiSQL
+  title: HeidiSQL
+  category: developer-tools
+  tagline: Database administration made easy
+  description: Desktop tool for developers and DBAs who live in SQL all day. Connect to MariaDB, MySQL, PostgreSQL, Microsoft SQL Server, SQLite, Interbase and Firebird from one clean, fast GUI. Browse and edit data, design and refactor tables, run and save queries, and quickly fix issues.
+  homepage: www.heidisql.com
+  repository: github.com/HeidiSQL/HeidiSQL/tree/lazarus
+  license: GPL-2.0-only
+  wikipedia: en.wikipedia.org/wiki/HeidiSQL
+
 - id: HellbombScript
   title: HellbombScript
   category: gaming
@@ -1052,6 +1226,16 @@
   wikipedia: en.wikipedia.org/wiki/International_Chemical_Identifier
   license: MIT
 
+- id: Infenrux-Engine
+  title: Infenrux Engine
+  category: gaming
+  tagline: Infernux is an open-source game engine combining a native C++ runtime with a Python layer for gameplay and tools.
+  description: Infernux is an open-source game engine for building and experimenting with real-time games. It combines a native C++ runtime with Python-based gameplay and editor tooling, and is developed as an independent project focused on accessible iteration and extensibility.
+  homepage: infernux-engine.com/
+  repository: github.com/ChenlizheMe/Infernux
+  license: MIT
+  wikipedia: infernux-engine.com/wiki/site/zh/api/index.html
+
 - id: Inkeys
   title: Inkeys
   category: productivity
@@ -1079,6 +1263,15 @@
   repository: github.com/tariknz/irdashies
   license: MIT
   
+- id: JAVIS-OS
+  title: JAVIS OS
+  category: ai-tools
+  tagline: Your AI workforce. Never miss the best AI.
+  description: "JAVIS OS is an open source, self-hosted AI assistant. It turns Claude, ChatGPT, Gemini, Grok and other models into one workforce that runs on the user's own computer or server, with shared memory, tools through the Model Context Protocol, scheduled jobs and chat channels. There is no JAVIS OS cloud service and no account: all data stays on the user's machine. It is written in Python, MIT licensed, and developed in the open on GitHub."
+  homepage: javisos.com
+  repository: github.com/blogminhquy/javis-os
+  license: MIT
+
 - id: JD-GUI-DUO
   title: JD-GUI-DUO
   category: developer-tools
@@ -1196,6 +1389,15 @@
   repository: github.com/kovamd/kova
   license: GPL-3.0-or-later
   
+- id: Kover
+  title: Kover
+  category: productivity
+  tagline: An unofficial cross-platform Kavita client
+  description: A dedicated cross-platform Kavita client featuring offline reading with seamless progress synchronization. Works on mobile, desktop, and web
+  homepage: github.com/rodonisi/kover
+  repository: github.com/rodonisi/kover
+  license: Apache-2.0
+
 - id: KSP-CKAN
   title: KSP-CKAN
   category: gaming
@@ -1350,6 +1552,251 @@
   homepage: lyrion.org/
   repository: github.com/LMS-Community/slimserver/
   license: GPL-2.0-only
+
+- id: LUKsbox
+  title: LUKsbox
+  category: other
+  tagline: Post-quantum, fido2, vault, privacy
+  description: Store sensitive files in the cloud, or on shared media without trusting the host. LUKSbox is a Rust-based encrypted-container tool with passphrase, FIDO2 (YubiKey, Titan, Nitrokey, Windows Hello), TPM 2.0, and hybrid post-quantum (ML-KEM-768 / 1024) keyslots. Mounts as a real drive on Linux, macOS, and Windows.
+  homepage: luksbox.penthertz.com/
+  repository: github.com/PentHertz/LUKSbox
+  license: Apache-2.0
+
+- id: MaaNTE
+  title: MaaNTE
+  category: gaming
+  tagline: A tool designed to simplify gameplay in Neverness to Everness by simulating regular interaction actions.
+  description: This software is a third-party tool designed to simplify gameplay in Neverness to Everness by simulating regular interaction actions. This project complies with relevant laws and regulations. It aims to reduce repetitive operations for users, does not disrupt game balance or provide unfair advantages, and will never modify any game files or data.
+  homepage: github.com/1bananachicken/MaaNTE
+  repository: github.com/1bananachicken/MaaNTE
+  license: AGPL-3.0-only
+
+- id: MahApps.Metro
+  title: MahApps.Metro
+  category: developer-tools
+  tagline: WPF XAML UI OSS
+  description: A toolkit for creating awesome WPF applications. Lots of goodness out-of-the box.
+  homepage: mahapps.com/
+  repository: github.com/MahApps/MahApps.Metro
+  license: MIT
+
+- id: Mercury-HF-Modem
+  title: Mercury HF Modem
+  category: other
+  tagline: Mercury is a modem for Short Waves
+  description: Mercury is a Digital Radio OFDM protocol for HF broadcast and peer-to-peer ARQ connections with compatible TCP interfaces.
+  homepage: mercury.hermes.radio/
+  repository: github.com/Rhizomatica/mercury
+  license: GPL-3.0-only
+
+- id: Mini-Diarium
+  title: Mini Diarium
+  category: productivity
+  tagline: A local-only journal with serious encryption. Free, open source, and never touches the internet.
+  description: "Mini Diarium is a journaling app that keeps every entry encrypted on your own machine. It doesn't connect to the internet, doesn't sync to a cloud, and doesn't collect analytics. You write, the app encrypts what you wrote, and that's the end of the story: no account to create, no server to trust, no data leaving your computer. The project exists for people who want a private place to write and don't want to think twice about who else might read it."
+  homepage: mini-diarium.com/
+  repository: github.com/fjrevoredo/mini-diarium
+  license: MIT
+
+- id: MobiFlight
+  title: MobiFlight
+  category: gaming
+  tagline: MobiFlight is a free, open-source project built for flight sim enthusiasts.
+  description: MobiFlight is the free, open-source solution for bringing your flight sim controllers together in one place.
+  homepage: mobiflight.com
+  repository: github.com/MobiFlight/MobiFlight-Connector
+  license: MIT
+
+- id: Mouzi
+  title: Mouzi
+  category: productivity
+  tagline: Your downloads, tamed.
+  description: A free, privacy-first automatic file organizer that quietly sorts your Downloads folder from the system tray.
+  homepage: mouzi.cc/
+  repository: github.com/hsr88/mouzi
+  license: MIT
+
+- id: mStream
+  title: mStream
+  category: audio
+  tagline: The easiest music server to setup
+  description: A simple music streaming server with great cross platform support
+  homepage: mstream.io
+  repository: github.com/IrosTheBeggar/mStream
+  license: GPL-3.0-only
+
+- id: Nock
+  title: Nock
+  category: productivity
+  tagline: A tiny native notch and top bar for Windows 10/11, written in Rust in about 1 MB.
+  description: Nock is a free, MIT-licensed notch and top bar for Windows 10/11. It shows media, timers, system controls and shortcuts at the top edge of the screen. It’s written in Rust with no Electron or webview, ships as a small portable .exe or installer, and has a Linux preview.
+  homepage: nock.akhileshvarute.me/
+  repository: github.com/Akhilesh-Varute/Nock
+  license: MIT
+
+- id: Open-Multiplayer
+  title: Open Multiplayer
+  category: gaming
+  tagline: "A brand new multiplayer mod for Grand Theft Auto: San Andreas that is fully backwards compatible with San Andreas Multiplayer."
+  description: "Open Multiplayer (open.mp) is an open-source multiplayer platform for Grand Theft Auto: San Andreas, built as a modern and backward-compatible successor to SA-MP, with support for custom servers, game modes, scripts, plugins, and improved performance, security, and features. Currently we publish two projects, one for the server side and one for clients. I'll link both below: Server: https://github.com/openmultiplayer/open.mp Launcher: https://github.com/openmultiplayer/launcher We need signing certs for the launcher part, servers are handled by server developers and tech savvy people so they know how to handle programs that are not signed, while launchers are used mainly by normal/regular players who are annoyed by the warnings. Our launcher project, at this point, basically launches the game and injects the old, abandoned, project named SA-MP (San Andreas Multiplayer) until we finish the client project ourselves, so we can completely replace usage of SA-MP files too. Those SA-MP files (completely untouched and unmodified) are closed source sadly, it contains 2 dll files (one is from \"bass\" project for audio processing and the other is samp.dll). But our own launcher itself is completely open source and available on the repository."
+  homepage: open.mp/
+  repository: github.com/openmultiplayer/launcher
+  license: MPL-2.0
+
+- id: Open-Science
+  title: Open Science
+  category: science
+  tagline: The open-source AI research workbench with scientific AI agents
+  description: Open Science is an open-source, local-first, model-agnostic AI research workbench with scientific AI agents for reproducible research and discovery. Built for researchers, it runs on your own computer (macOS, Windows, Linux). Create a project, describe a task in plain language, and let the AI agent read files, run Python and R code, search the web, call scientific data connectors, and return reproducible reports, tables, and figures linked to an inspectable activity history in one workspace.
+  homepage: www.aipoch.com
+  repository: github.com/aipoch/open-science
+  license: Apache-2.0
+
+- id: OpenAlice
+  title: OpenAlice
+  category: other
+  tagline: Opensource Agent-Native Trading Workspace
+  description: OpenAlice turns trading into a coding task — a workspace, files, version control — so the agent CLI you already pay for can research, decide, and execute. Bring your own;swap it anytime.
+  homepage: github.com/TraderAlice/OpenAlice
+  repository: github.com/TraderAlice/OpenAlice
+  license: AGPL-3.0-only
+
+- id: OpenIGI
+  title: OpenIGI
+  category: gaming
+  tagline: An open-source reimplementation of the Project I.G.I. and I.G.I. 2 game engine, played with your own copy of the original games.
+  description: "OpenIGI is a GPL-3.0 clean-room reimplementation of the engine behind Project I.G.I. (2000) and I.G.I. 2: Covert Strike (2003). It plays the original missions faithfully from the player's own copy of the games (it ships none of their data) and adds a modern renderer, co-op and multiplayer, mod support, a mission editor and a launcher that installs and updates the game. It runs on Windows, Linux, macOS and in the browser."
+  homepage: openigi.com
+  repository: github.com/OpenIGI/OpenIGI
+  license: GPL-3.0-only
+
+- id: OpenSquilla
+  title: OpenSquilla
+  category: ai-tools
+  tagline: A token-efficient microkernel AI agent for CLI, Web UI, and chat channels.
+  description: OpenSquilla is an Apache-2.0 open-source, token-efficient microkernel AI agent. A local gateway routes turns through provider adapters, sandboxing, persistent memory, built-in tools, and shared desktop, Web UI, and CLI entry points.
+  homepage: opensquilla.ai/
+  repository: github.com/opensquilla/opensquilla
+  license: Apache-2.0
+
+- id: openwong2kim-wmux
+  title: openwong2kim-wmux
+  category: developer-tools
+  tagline: A native Windows terminal multiplexer for running multiple AI coding agents side by side — with built-in browser automation and a Model Context Protocol bridge, no WSL required.
+  description: "wmux is an open-source terminal multiplexer for Windows, built for developers who run AI coding agents such as Claude Code, Codex CLI, and Gemini CLI. It splits, tabs, and persists multiple terminal sessions natively on Windows (via ConPTY, without WSL), and adds an agent-aware layer: a built-in browser the agent can drive through the Chrome DevTools Protocol, an auto-registering Model Context Protocol server, and agent-to-agent coordination. A background daemon keeps sessions alive across app restarts and reboots. The goal is to make running and coordinating several AI agents on Windows a reliable, first-class workflow."
+  homepage: wmux.app/
+  repository: github.com/openwong2kim/wmux
+  license: MIT
+
+- id: Oryxis
+  title: Oryxis
+  category: developer-tools
+  tagline: A modern SSH client built entirely in Rust
+  description: Oryxis is a desktop SSH client with a modern UI, an encrypted vault for credentials, Cloud providers features and much more.
+  homepage: oryxis.app/
+  repository: github.com/wilsonglasser/oryxis
+  license: AGPL-3.0-only
+
+- id: PhotoFlare
+  title: PhotoFlare
+  category: graphics
+  tagline: A powerful yet easy-to-use cross-platform image editor.
+  description: This is an effort to bring quick, simple but powerful image editing to the masses. Photoflare is inspired by the image editor currently only available on Microsoft Windows - PhotoFiltre. However, it will not be a straight clone. It is being built from the ground up to be much improved and cross platform too!
+  homepage: photoflare.io
+  repository: github.com/PhotoFlare/photoflare
+  license: GPL-3.0-only
+
+- id: Project-Lotus
+  title: Project Lotus
+  category: gaming
+  tagline: A popular host-only Among Us mod which adds new features, roles, and general content.
+  description: "Project: Lotus is a host-only Among Us mod which adds new content to the Among Us base game. It features content from games such as Town of Salem, as well as many unique features not seen in other mods. It also has an extensive developer API, allowing people to extend the mod's features through addons, which are mini-mods written in C#."
+  homepage: lotusau.top/
+  repository: github.com/Lotus-AU/LotusContinued
+  license: GPL-3.0-only
+
+- id: Pulse
+  title: Pulse
+  category: developer-tools
+  tagline: Monitoring for Proxmox, Docker, Kubernetes, TrueNAS, and vSphere that watches your infrastructure so you do not have to.
+  description: Pulse is an open-source infrastructure monitoring platform for homelabs, system administrators, internal IT teams, and service providers. It unifies health, metrics, alerts, recovery visibility, and agent-based telemetry across Proxmox, Docker, Kubernetes, TrueNAS, vSphere, and standalone machines.
+  homepage: pulserelay.pro
+  repository: github.com/rcourtman/Pulse
+  license: MIT
+
+- id: QelectroTech
+  title: QelectroTech
+  category: graphics
+  tagline: It is a libre and open source desktop application to create diagrams and schematics.
+  description: QElectroTech, or QET in short, is a libre and open source desktop application to create diagrams and schematics. The software is primarily intended to create electrical documentation but it can also be used to draw any kinds of diagrams, such as those made in pneumatics, hydraulics, process industries, electronics... Generally speaking, QET is a CAD/CAE editor focusing on schematics drawing features. This means that there are no embedded simulating or calculating functionalities and it is not planned to implement them. The main goal of the developers is to provide a libre, easy to use and effective software for schematics drawing purposes.
+  homepage: qelectrotech.org/
+  repository: github.com/qelectrotech/qelectrotech-source-mirror
+  license: GPL-2.0-only
+
+- id: RustNet
+  title: RustNet
+  category: developer-tools
+  tagline: See which processes are using your network, live in your terminal.
+  description: RustNet is an open-source terminal network monitor for Linux, macOS, Windows, and FreeBSD. It shows live network connections, identifies the local processes behind them when available, and displays bandwidth and protocol details to help developers and system administrators troubleshoot network activity.
+  homepage: github.com/domcyrus/rustnet
+  repository: github.com/domcyrus/rustnet
+  license: Apache-2.0
+
+- id: second-brain-cloudflare
+  title: second-brain-cloudflare
+  category: ai-tools
+  tagline: One shared, self-hosted memory for Claude, ChatGPT, Cursor, and every other AI tool you use.
+  description: "Second Brain gives AI tools a persistent, shared memory that belongs to the user. It runs as a Cloudflare Worker inside the user's own Cloudflare account — self-hosted and MIT-licensed, so memories are never held by a third party. Connected tools (Claude, ChatGPT, Cursor, and any MCP-compatible client) store and semantically recall context as the user works: decisions, preferences, and project knowledge that would otherwise be re-explained every session. The binaries to be signed belong to the Second Brain desktop app for Windows and macOS, which provisions a Second Brain into the user's own account with no command-line steps and then acts as the native shell for their personal dashboard."
+  homepage: github.com/rahilp/second-brain-cloudflare
+  repository: github.com/rahilp/second-brain-cloudflare
+  license: MIT
+
+- id: SlothClash
+  title: SlothClash
+  category: other
+  tagline: A cross-platform desktop GUI client for Mihomo (Clash Meta), built with Wails, Go, and React.
+  description: Sloth Clash is a GPL-3.0 open-source desktop client for Mihomo (Clash Meta). It provides a graphical interface for managing profiles, proxies, rules, and advanced configuration workflows, with desktop builds for Windows, macOS, and Linux. The project is implemented with Wails, Go, and React, and aims to provide a modern, maintainable desktop experience for the Clash/Mihomo ecosystem.
+  homepage: github.com/Nemu-x/SlothClash
+  repository: github.com/Nemu-x/SlothClash
+  license: GPL-3.0-only
+
+- id: Snap.Hutao.Remastered
+  title: Snap.Hutao.Remastered
+  category: gaming
+  tagline: Multifunctional Open-source Genshin Impact Toolkit 🧰
+  description: A Multifunctional Open-source Genshin Impact Toolkit 🧰 Which is Designed for Better Game Performance
+  homepage: snaphutaorp.org
+  repository: github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered
+  license: MIT
+  wikipedia: snaphutaorp.org/en/menu
+
+- id: Stemdeck
+  title: Stemdeck
+  category: audio
+  tagline: Local AI audio stem separation — isolate vocals, drums, bass, guitar, piano, and other tracks from any song, privately on your own machine.
+  description: StemDeck is a free, open-source audio stem separator that runs entirely on your local machine. Users paste a YouTube URL or drop an MP3/WAV file, and StemDeck uses the Demucs neural network model to split the audio into up to six stems — vocals, drums, bass, guitar, piano, and other. Results are presented in a DAW-inspired browser interface with waveform visualization, per-stem playback control, BPM/key/loudness analysis, and stem download. No audio is sent to any external server. StemDeck ships as a self-contained Windows portable app that bundles Python, FFmpeg, and the Demucs model, requiring no installation or technical setup from the user.
+  homepage: github.com/thcp/stemdeck
+  repository: github.com/thcp/stemdeck
+  license: AGPL-3.0-only
+
+- id: SWI-Prolog
+  title: SWI-Prolog
+  category: developer-tools
+  tagline: Comprehensive Prolog implementation
+  description: SWI-Prolog is a mature, open-source implementation of the Prolog programming language, originally released in 1987 and continuously developed since. Written in C11 and Prolog, it runs on Linux, macOS, Windows, the BSDs, other POSIX systems, and in the browser via WebAssembly. Distributed under the BSD-2-Clause license, it extends standard Prolog with multi-threading, tabling (SLG resolution), constraint programming (CLP(FD), CLP(B), CLP(Q,R)), an SSL-secured HTTP server and client, an RDF store, a Foreign Language Interface to C/C++/Java/Python, the XPCE GUI toolkit, and an integrated development environment. SWI-Prolog is used worldwide in teaching, research, and industry for applications ranging from natural-language processing, knowledge representation, and semantic-web data to software verification, business-rule engines, legal and medical reasoning, and machine learning (ILP and probabilistic logic programming). It is maintained by a small core team with contributions from a broad open-source community, and is supported commercially by SWI-Prolog Solutions b.v.
+  homepage: www.swi-prolog.org
+  repository: github.com/SWI-Prolog/swipl-devel
+  license: BSD-2-Clause
+  wikipedia: en.wikipedia.org/wiki/SWI-Prolog
+
+- id: Tabularis
+  title: Tabularis
+  category: developer-tools
+  tagline: Open-source desktop SQL workspace for 15+ databases, with a built-in MCP server for AI agents.
+  description: Tabularis is an open-source desktop SQL workspace for PostgreSQL, MySQL/MariaDB, SQLite and 12+ more databases like DuckDB, ClickHouse, Redis and Firestore. Its built-in MCP server lets Claude, Cursor and Devin (formerly Windsurf) read your schema and run queries in the same app you already use.
+  homepage: tabularis.dev
+  repository: github.com/TabularisDB/tabularis
+  license: Apache-2.0
 
 - id: The-Logfile-Navigator
   title: lnav
@@ -2752,6 +3199,15 @@
   repository: github.com/mapeditor/tiled
   license: GPL-2.0-only
 
+- id: TikZ-Editor
+  title: TikZ Editor
+  category: graphics
+  tagline: WYSIWYG editor for TikZ diagrams in LaTeX
+  description: A WYSIWYG editor that can be used to design scientific figures for LaTeX papers using the TikZ package. The app features parallel a source editor and an editable canvas, with the two views staying in sync. It allows repositioning and resizing elements by dragging, creating new elements using tools, and has many convenience features like grouping, an inspector, and alignment tools. This simplifies the design process compared to writing the figure fully manually, in particular when it comes to making alignment look good.
+  homepage: tikz.dev/editor/
+  repository: github.com/DominikPeters/tikz-editor/
+  license: MIT
+
 - id: Tokensave
   title: Tokensave
   category: developer-tools
@@ -2817,6 +3273,16 @@
   repository: github.com/brondavies/TrayToolbar
   license: MIT
   
+- id: TrenchBroom
+  title: TrenchBroom
+  category: gaming
+  tagline: A modern cross-platform level editor for Quake-engine based games.
+  description: TrenchBroom is a level editing program for brush-based game engines such as Quake, Quake 2, and Hexen 2. TrenchBroom is easy to use and provides many simple and advanced tools to create complex and interesting levels with ease.
+  homepage: trenchbroom.github.io/
+  repository: github.com/TrenchBroom/TrenchBroom
+  license: GPL-3.0-only
+  wikipedia: en.wikipedia.org/wiki/Quake_modding#Other_tools
+
 - id: TurboVNC
   title: TurboVNC
   category: developer-tools
@@ -2853,6 +3319,15 @@
   repository: github.com/ValveResourceFormat/ValveResourceFormat
   license: MIT
 
+- id: TypeWhisper-for-Windows
+  title: TypeWhisper for Windows
+  category: productivity
+  tagline: Open-source speech-to-text and AI text processing for Windows.
+  description: "The project is part of the TypeWhisper open-source ecosystem on GitHub. The Windows repository is public and GPLv3-licensed: https://github.com/TypeWhisper/typewhisper-win As of May 20, 2026, the Windows repository shows 120 stars, 15 forks, 104 releases, and 74,277 release asset downloads. Stable Windows releases are distributed through GitHub Releases: https://github.com/TypeWhisper/typewhisper-win/releases/latest TypeWhisper also has an established related macOS open-source project in the same GitHub organization with 1,207 stars and 79 forks: https://github.com/TypeWhisper/typewhisper-mac The Windows repository includes public build/test instructions, GitHub Actions release workflows, a privacy policy, and a code signing policy."
+  homepage: github.com/TypeWhisper/typewhisper-win
+  repository: github.com/TypeWhisper/typewhisper-win
+  license: GPL-3.0-only
+
 - id: Vibepollo
   title: Vibepollo
   category: gaming
@@ -2880,6 +3355,15 @@
   homepage: vdd.mikethetech.com/
   repository: github.com/VirtualDisplay/Virtual-Display-Driver
   license: MIT
+
+- id: VirtualSpace
+  title: VirtualSpace
+  category: productivity
+  tagline: Virtual Desktop Enhancement GUI Program For Win10 & Win11
+  description: Virtual Desktop Enhancement GUI Program For Win10 & Win11
+  homepage: github.com/newlooper/VirtualSpace
+  repository: github.com/newlooper/VirtualSpace
+  license: GPL-3.0-only
 
 - id: VKey
   title: VKey
@@ -2989,6 +3473,15 @@
   repository: github.com/WLJSTeam/wolfram-js-frontend
   license: GPL-3.0-only
 
+- id: Worktrunk
+  title: Worktrunk
+  category: developer-tools
+  tagline: Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
+  description: Worktrunk is a CLI for git worktree management, designed for running AI agents in parallel. Worktrunk's three core commands make worktrees as easy as branches. Plus, Worktrunk has a bunch of quality-of-life features to simplify working with many parallel changes, including hooks to automate local workflows.
+  homepage: worktrunk.dev
+  repository: github.com/max-sixty/worktrunk/
+  license: Apache-2.0
+
 - id: Wox
   title: Wox
   category: productivity
@@ -3091,6 +3584,15 @@
   description: Zenless Zone Zero - One Dragon is a research project focused on automating operations on the Windows system. It primarily utilizes methods such as system screenshots, OCR recognition, YOLO detection, and keyboard/mouse control to automatically complete daily tasks in the game Zenless Zone Zero, thereby reducing repetitive gameplay for players.
   homepage: one-dragon.com/zzz/zh/home.html
   repository: github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon
+  license: GPL-3.0-only
+
+- id: ZenTimings
+  title: ZenTimings
+  category: other
+  tagline: A free, simple and lightweight app for monitoring memory parameters on Ryzen platform.
+  description: ZenTimings shows memory timings, voltages, Infinity Fabric, Memory Controller clocks and other various parameters on AMD Zen platforms in a compact interface.
+  homepage: zentimings.com/
+  repository: github.com/irusanov/ZenTimings
   license: GPL-3.0-only
 
 - id: Zephyr
